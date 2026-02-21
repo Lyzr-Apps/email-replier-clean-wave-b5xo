@@ -1,0 +1,27 @@
+{
+  "agent_name": "Reply Sender Agent",
+  "agent_id": "69995e22bdf6b4ca4c1bee2f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "status": {"type": "string"},
+          "message_id": {"type": "string"},
+          "thread_id": {"type": "string"},
+          "sent_at": {"type": "string"},
+          "recipient": {"type": "string"},
+          "error": {"type": "string"}
+        },
+        "required": ["status", "message_id", "thread_id", "sent_at", "recipient", "error"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

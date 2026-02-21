@@ -1,0 +1,36 @@
+{
+  "agent_name": "Email Reply Manager",
+  "agent_id": "69995e33bdf6b4ca4c1bee35",
+  "description": "Coordinates email analysis and reply drafting, routes the selected email to sub-agents and aggregates the final draft reply",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "draft_reply": "string",
+    "reply_subject": "string",
+    "email_type": "string",
+    "tone_used": "string",
+    "key_points_addressed": [
+      "string"
+    ],
+    "word_count": "number",
+    "thread_id": "string",
+    "sender_name": "string",
+    "sender_email": "string",
+    "analysis_summary": "string"
+  },
+  "example_response": {
+    "draft_reply": "sample string",
+    "reply_subject": "sample string",
+    "email_type": "sample string",
+    "tone_used": "sample string",
+    "key_points_addressed": [
+      "sample string"
+    ],
+    "word_count": 0,
+    "thread_id": "sample string",
+    "sender_name": "sample string",
+    "sender_email": "sample string",
+    "analysis_summary": "sample string"
+  }
+}

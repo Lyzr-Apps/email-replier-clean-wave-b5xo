@@ -1,0 +1,40 @@
+{
+  "agents": {
+    "email_fetcher": {
+      "agent_id": "69995e21746ef9435cac7e23",
+      "name": "Email Fetcher Agent",
+      "type": "independent",
+      "tools": ["GMAIL_FETCH_EMAILS"],
+      "trigger": "On app load / Refresh button"
+    },
+    "email_analyzer": {
+      "agent_id": "69995e211b86f70befdb2326",
+      "name": "Email Analyzer Agent",
+      "type": "sub-agent",
+      "tools": ["GMAIL_FETCH_MESSAGE_BY_THREAD_ID"],
+      "trigger": "Auto (via Manager)"
+    },
+    "reply_composer": {
+      "agent_id": "69995dfe746ef9435cac7e1a",
+      "name": "Reply Composer Agent",
+      "type": "sub-agent",
+      "tools": [],
+      "trigger": "Auto (via Manager)"
+    },
+    "email_reply_manager": {
+      "agent_id": "69995e33bdf6b4ca4c1bee35",
+      "name": "Email Reply Manager",
+      "type": "manager",
+      "tools": [],
+      "managed_agents": ["69995e211b86f70befdb2326", "69995dfe746ef9435cac7e1a"],
+      "trigger": "Generate Reply button"
+    },
+    "reply_sender": {
+      "agent_id": "69995e22bdf6b4ca4c1bee2f",
+      "name": "Reply Sender Agent",
+      "type": "independent",
+      "tools": ["GMAIL_REPLY_TO_THREAD"],
+      "trigger": "Send Reply button"
+    }
+  }
+}

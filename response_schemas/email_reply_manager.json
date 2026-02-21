@@ -1,0 +1,31 @@
+{
+  "agent_name": "Email Reply Manager",
+  "agent_id": "69995e33bdf6b4ca4c1bee35",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "draft_reply": {"type": "string"},
+          "reply_subject": {"type": "string"},
+          "email_type": {"type": "string"},
+          "tone_used": {"type": "string"},
+          "key_points_addressed": {"type": "array", "items": {"type": "string"}},
+          "word_count": {"type": "number"},
+          "thread_id": {"type": "string"},
+          "sender_name": {"type": "string"},
+          "sender_email": {"type": "string"},
+          "analysis_summary": {"type": "string"}
+        },
+        "required": ["draft_reply", "reply_subject", "email_type", "tone_used", "key_points_addressed", "word_count", "thread_id", "sender_name", "sender_email", "analysis_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "agent_name": "Reply Composer Agent",
+  "agent_id": "69995dfe746ef9435cac7e1a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "draft_reply": {"type": "string"},
+          "reply_subject": {"type": "string"},
+          "email_type": {"type": "string"},
+          "tone_used": {"type": "string"},
+          "key_points_addressed": {"type": "array", "items": {"type": "string"}},
+          "word_count": {"type": "number"}
+        },
+        "required": ["draft_reply", "reply_subject", "email_type", "tone_used", "key_points_addressed", "word_count"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

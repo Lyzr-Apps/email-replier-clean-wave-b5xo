@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+    {"id": "email_fetcher", "type": "Agent", "label": "Email Fetcher Agent", "nodeCategory": "agent"},
+    {"id": "email_reply_manager", "type": "Agent", "label": "Email Reply Manager", "nodeCategory": "agent"},
+    {"id": "email_analyzer", "type": "Agent", "label": "Email Analyzer Agent", "nodeCategory": "agent"},
+    {"id": "reply_composer", "type": "Agent", "label": "Reply Composer Agent", "nodeCategory": "agent"},
+    {"id": "reply_sender", "type": "Agent", "label": "Reply Sender Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "email_fetcher"},
+    {"source": "email_fetcher", "target": "email_reply_manager"},
+    {"source": "email_reply_manager", "target": "email_analyzer"},
+    {"source": "email_reply_manager", "target": "reply_composer"},
+    {"source": "email_reply_manager", "target": "reply_sender"},
+    {"source": "reply_sender", "target": "output_node"}
+  ]
+}

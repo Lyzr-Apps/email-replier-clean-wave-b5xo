@@ -1,0 +1,42 @@
+{
+  "agent_name": "Email Fetcher Agent",
+  "agent_id": "69995e21746ef9435cac7e23",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "emails": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "sender_name": {"type": "string"},
+                "sender_email": {"type": "string"},
+                "subject": {"type": "string"},
+                "snippet": {"type": "string"},
+                "timestamp": {"type": "string"},
+                "thread_id": {"type": "string"},
+                "message_id": {"type": "string"},
+                "category": {"type": "string"},
+                "is_unread": {"type": "boolean"}
+              },
+              "required": ["sender_name", "sender_email", "subject", "snippet", "timestamp", "thread_id", "message_id", "category", "is_unread"],
+              "additionalProperties": false
+            }
+          },
+          "total_count": {"type": "number"},
+          "status": {"type": "string"}
+        },
+        "required": ["emails", "total_count", "status"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

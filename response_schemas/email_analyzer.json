@@ -1,0 +1,33 @@
+{
+  "agent_name": "Email Analyzer Agent",
+  "agent_id": "69995e211b86f70befdb2326",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "thread_id": {"type": "string"},
+          "email_type": {"type": "string"},
+          "sender_name": {"type": "string"},
+          "sender_email": {"type": "string"},
+          "subject": {"type": "string"},
+          "full_thread": {"type": "string"},
+          "key_points": {"type": "array", "items": {"type": "string"}},
+          "action_items": {"type": "array", "items": {"type": "string"}},
+          "sender_intent": {"type": "string"},
+          "tone": {"type": "string"},
+          "time_sensitive_info": {"type": "string"},
+          "suggested_reply_tone": {"type": "string"}
+        },
+        "required": ["thread_id", "email_type", "sender_name", "sender_email", "subject", "full_thread", "key_points", "action_items", "sender_intent", "tone", "time_sensitive_info", "suggested_reply_tone"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
